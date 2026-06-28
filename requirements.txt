@@ -1,0 +1,3 @@
+# Zero runtime dependencies — uses the stdlib sqlite3 for real query execution.
+#   pip install openai   # to use the LLMGenerator
+#   pip install pytest   # to run tests
